@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Animated Menu</title>
+    <!-- Load Feather Icons --><script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="circle-menu" id="circle-menu">
+        <!-- This is the green sliding circle --><div class="menu-indicator" id="menu-indicator"></div>
+
+        <!-- This is the central button --><button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+            <i data-feather="menu" class="icon icon-menu"></i>
+            <i data-feather="x" class="icon icon-close"></i>
+        </button>
+
+        <!-- These are the icons in the circle --><ul class="menu-items">
+            <!-- We use --i as a CSS variable for the item's index --><li class="menu-item active" style="--i: 0;" data-index="0">
+                <i data-feather="home"></i>
+            </li>
+            <li class="menu-item" style="--i: 1;" data-index="1">
+                <i data-feather="user"></i>
+            </li>
+            <li class="menu-item" style="--i: 2;" data-index="2">
+                <i data-feather="settings"></i>
+            </li>
+            <li class="menu-item" style="--i: 3;" data-index="3">
+                <i data-feather="mail"></i>
+            </li>
+            <li class="menu-item" style="--i: 4;" data-index="4">
+                <i data-feather="video"></i>
+            </li>
+            <li class="menu-item" style="--i: 5;" data-index="5">
+                <i data-feather="key"></i>
+            </li>
+            <li class="menu-item" style="--i: 6;" data-index="6">
+                <i data-feather="command"></i> <!-- Using 'command' for gamepad --></li>
+            <li class="menu-item" style="--i: 7;" data-index="7">
+                <i data-feather="camera"></i>
+            </li>
+        </ul>
+    </div>
+
+    <script src="script.js" ></script>
+
+</body>
+</html>
+
+
